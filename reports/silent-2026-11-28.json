@@ -1,0 +1,847 @@
+{
+  "from": "2026-11-27",
+  "to": "2026-11-28",
+  "compared_version_records": 303486,
+  "silent_edits": [],
+  "silent_edit_count": 0,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.aaly/aaly",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Fractal-Neurons/pacta",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.20.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.15.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ThryveBaseline/agent-services-001",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.26.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.22.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.11.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.19.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.hawaleska/packaging-symbols",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.27.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.25.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.18.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.11.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.16.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "app.ip/ipinfo",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.govconapi/govconapi",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ChristopherLaughlin/mcp-us-tariff",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.diegobruegger-prog/shortformkit",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nanoparse-dev/nanoparse-mcp",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.24.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.11.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.thetempleofdoom.titan-mcp/titan",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.lochless/lochless",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.lochless/lochless",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.13.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.MsingathiM/swapeazi",
+      "version": "2.4.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ChristopherLaughlin/mcp-sec-edgar",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.21.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tapeperp/tape",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.28.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.17.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.15.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.11.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ThryveBaseline/agent-services-003",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.17.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.aaly/aaly",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ThryveBaseline/agent-services-008",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.9.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.heystacks/heystack",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.aaly/aaly",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.orggen/orggen",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ChristopherLaughlin/mcp-uspto-trademark",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.aaly/aaly",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.15.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "jp.yomitasu/orecen-com",
+      "version": "1.0.1",
+      "from": "deleted",
+      "to": "active"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.6.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ChristopherLaughlin/mcp-us-tariff",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.13.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.lochless/lochless",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.11.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.MsingathiM/swapeazi",
+      "version": "2.4.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.nanoparse-dev/nanoparse-mcp",
+      "version": "2.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.17.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.13.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.15.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.15.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.corpusfetch/corpusfetch",
+      "version": "1.0.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.29.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.gc-airporttransfers/booking",
+      "version": "2.4.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ChristopherLaughlin/mcp-sec-edgar",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.heystacks/heystack",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.14.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.ytriple.storetechscan/storetechscan",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.diegobruegger-prog/shortformkit",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.17.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.12",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.11.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.17.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.22.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.moogili/evaluation",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.ytriple.storetechscan/storetechscan",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.10",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andrechek.room-planner/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ChristopherLaughlin/mcp-uspto-trademark",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.nanoparse-dev/nanoparse-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.63",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.19.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FTHTrading/genesis402-mcp",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.9.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.MsingathiM/swapeazi",
+      "version": "2.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Clousd-Android/clousd-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.68.14",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.flgisimone/agentrica",
+      "version": "0.8.1",
+      "from": "active",
+      "to": "deprecated"
+    }
+  ],
+  "new_version_records": 2417,
+  "vanished_version_records": 0
+}
