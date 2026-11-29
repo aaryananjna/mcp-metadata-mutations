@@ -1,0 +1,271 @@
+{
+  "from": "2026-11-28",
+  "to": "2026-11-29",
+  "compared_version_records": 305903,
+  "silent_edits": [],
+  "silent_edit_count": 0,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "com.icepartsdb/ice-machine-parts",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "cloud.dchub/mcp-server",
+      "version": "2.12.65",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.spookylab/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ke.co.swiftpesa/african-money",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.evolutionlabs-dev/signal-bureau",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.MikeyPetrillo/agent402",
+      "version": "0.17.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.evolutionlabs-dev/signal-bureau",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.icepartsdb/ice-machine-parts",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.spookylab/mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.rushhourplanner/rush-hour-planner",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.2.20",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.leoly5945-hash/saveiq",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.237.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.evolutionlabs-dev/signal-bureau",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Artexis10/exomem",
+      "version": "0.201.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sobelendimm/deskhand",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.2.18",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kumar-miskin/apiverify",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.spookylab/mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.khalidsaidi/a2abench",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sobelendimm/deskhand",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.2.19",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "2.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ke.co.swiftpesa/african-money",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.spookylab/mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.evolutionlabs-dev/signal-bureau",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.69.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HeliumEdu/connector",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.trymultitude/multitude-memory",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    }
+  ],
+  "new_version_records": 2646,
+  "vanished_version_records": 0
+}
