@@ -1,0 +1,1573 @@
+{
+  "from": "2026-11-29",
+  "to": "2026-12-02",
+  "compared_version_records": 308549,
+  "silent_edits": [],
+  "silent_edit_count": 0,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.github.stackwares/casama",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.2",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.midgardfinance/drugs",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "store.wizbi/prices",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.grantsights/grant-finder",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.17.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.samuelankrah/my-job-fleet",
+      "version": "1.0.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.238.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.6.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.12",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.relayger/messaging",
+      "version": "0.13.23",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.relayger/messaging",
+      "version": "0.13.24",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.3",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.fernwaylabs/finished-listing-stage",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.edsml-jz2321/quotemem",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cazimedia.agentnative/government-public-open-data-datasets-federal-state-city-statistics-census-records-police-education-schools",
+      "version": "0.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.samuelankrah/my-job-fleet",
+      "version": "1.0.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.7.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.slizer138/sitemap-url-extractor",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.areykh/klarto-media-tools",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.samuelankrah/my-job-fleet",
+      "version": "1.0.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.3.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.3.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.midgardfinance/drugs",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mishingo/renewalmath",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.RyanV1304/krewbill-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.samuelankrah/my-job-fleet",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.pages.datanest-stores/store",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.10.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.11.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.4.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.postnext/postnext",
+      "version": "1.5.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.zestli/operator",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "store.wizbi/prices",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.65",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.20.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ru.solistra/studio",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "3.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.RidioDevelopment/socialcrawl",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.21.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.13.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.18.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.workers.racketeer.racketeer-botapi/pretrade",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.choiyounggi/korea-data-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.presecuritytruth/record",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.13.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.zsraduly77/defi-flow-price-gap",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.slizer138/secretary-of-state-business-search",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tickerz/tickerz",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.4",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.14",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tickerz/tickerz",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.garmlink/garmlink",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.17.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.yogenpoonudurai/enki",
+      "version": "0.5.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "me.epi.hts/hts-lookup",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.4.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "me.epi.hts/hts-lookup",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.imagiolabs.www/imagio-relay",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.stk-evidence/stk",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.13.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.hyperdash/data",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.14.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.opsinlab/opsin",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.govconapi/govconapi",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.sslip.199-204-26-49/mirror-eye",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.azurecarbon/kodiak",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.5.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KoumeKoubou/japan-realestate",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "me.epi.hts/hts-lookup",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.7.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/government-public-open-data-datasets-federal-state-city-statistics-census-records-police-education-schools",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "me.epi.hts/hts-lookup",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.8.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.TheBugEater/sendpanda",
+      "version": "0.5.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.NexusFeed/nexusfeed-abc",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/government-public-open-data-datasets-federal-state-city-statistics-census-records-police-education-schools",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.smirnovlabs/ynab-mcp-server",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tickerz/tickerz",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.azurecarbon/kodiak",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Bilal10B/google-ads-transparency",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.24.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.29.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FeraTerra/feraterra-sdk",
+      "version": "4.9.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.19.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.TheBugEater/sendpanda",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mishingo/renewalmath",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.RidioDevelopment/socialcrawl",
+      "version": "2.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "tools.agent402/agent402",
+      "version": "0.17.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.6.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "br.com.sldx/mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.stk-evidence/stk",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.3.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.3.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.17.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nickzitzer/happy-platform-mcp",
+      "version": "7.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.10",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.13",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ca.905trades/business-card",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.koalafix/koalafix",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.dyiapanis/mediarag",
+      "version": "0.1.23",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.zurchin/mcp",
+      "version": "1.19.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.astockevent/astockevent",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Bilal10B/google-ads-transparency",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.4.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FeraTerra/feraterra-sdk",
+      "version": "4.9.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.9.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.presecuritytruth/record",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FeraTerra/feraterra-sdk",
+      "version": "4.9.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.8.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.FeraTerra/feraterra-sdk",
+      "version": "4.9.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Bilal10B/google-ads-transparency",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.orggen/orggen",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.getmerciai/merci",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.9.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/official-provenance-aggregations-insights-free-samples-open-data",
+      "version": "0.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.kellyiq/kellyiq",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.midgardfinance/drugs",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.kovca/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "team.overlord/overlord-god",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.provkeep/rules",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.15.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.22.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FeraTerra/feraterra-mcp",
+      "version": "4.9.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "br.com.sldx/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.imagiolabs.www/imagio-relay",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/strata-b2a-mcp",
+      "version": "2.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.9.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.slizer138/bulk-domain-availability-checker",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.IgorGanapolsky/mac-yolo-safeguards",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.hirefinn/finn",
+      "version": "2.15.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.zurchin/mcp",
+      "version": "1.19.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.hyperdash/data",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "tax.terminal/filing",
+      "version": "0.338.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.28.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.orggen/orggen",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tangerineindex/tangerine-index",
+      "version": "0.4.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mishingo/renewalmath",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.NexusFeed/nexusfeed-ltl",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "net.dabloons/dabloons",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.RidioDevelopment/socialcrawl",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "me.epi.hts/hts-lookup",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.orggen/orggen",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.areykh/klarto-data-tools",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.26.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "3.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.11",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.2",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.OwenScheuer/paceva",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cazimedia.agentnative/data-exchange",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.tickerscout/ticker-scout",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.The-825/counselorai",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.25.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.11.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.whiteknightonhorse/apibase",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.4.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.9.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.zurchin/mcp",
+      "version": "1.19.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.slizer138/lighthouse-pagespeed-audit",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.69.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cazimedia.agentnative/government-public-open-data-datasets-federal-state-city-statistics-census-records-police-education-schools",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.hyperdrift-io/deputy-workforce-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nzdsf2-gif/relayshield-firewall",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.12.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.8.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.12.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Gruver87/dup-presenter",
+      "version": "0.1.14",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.RidioDevelopment/socialcrawl",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.pages.datanest-stores/store",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.martcp/martcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.provkeep/rules",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.16.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.onetokenclub/club",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "net.dabloons/dabloons",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.15.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.edsml-jz2321/quotemem",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.areykh/klarto-document-web-tools",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.sslip.199-204-26-49/mirror-eye",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "store.wizbi/prices",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cazimedia.agentnative/official-provenance-aggregations-insights-free-samples-open-data",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.antistagflation/shop",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.andque/agent-data",
+      "version": "2.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.3.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.3",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.15.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.19.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "jp.yomitasu/securityiot-theshop-jp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "boats.charter/charter-boats",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.16.4",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.recipe-clipper/prep-it",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.stackwares/casama",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.edsml-jz2321/quotemem",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.27.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.11.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datanexusmcp/mcp-server",
+      "version": "2.4.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.pidgeon/mcp",
+      "version": "0.22.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.chunkydonut21/caelario",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.The-825/counselorai",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    }
+  ],
+  "new_version_records": 7998,
+  "vanished_version_records": 0
+}
