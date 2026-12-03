@@ -1,0 +1,631 @@
+{
+  "from": "2026-12-02",
+  "to": "2026-12-03",
+  "compared_version_records": 316547,
+  "silent_edits": [],
+  "silent_edit_count": 0,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.github.sorndotdev/snapstock-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.69",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PyModel/claude-agy-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.rcqsignals/data-oracle",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.patchwell/patchwell",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.28",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gotsimplified/csv",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "org.hominoport/hominoport",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "org.hominoport/hominoport",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "tax.terminal/filing",
+      "version": "0.346.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.theaiworldnetwork/aifusionone",
+      "version": "0.10.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.20",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.opsinlab/opsin",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "active"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.24",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.atilaahmettaner/tradingview-mcp",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.15.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.llpro.agentrecord/agent-record",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.cardnexus/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bittuitive.api/bittuitive",
+      "version": "1.4.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.llpro.countersign/countersign",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.18",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.threadctx-dev/threadctx-mcp",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.kvicket/kvicket",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gotsimplified/csv",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.patchwell/patchwell",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.workers.pomlabs.pom-data-api/bilibili-scraper",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.gotsimplified/csv",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.theaiworldnetwork/aifusionone",
+      "version": "0.10.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.cpln/control-plane",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tradeflags/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "org.hominoport/hominoport",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.llpro.countersign/countersign",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.26",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.11",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.atlasclose/demo",
+      "version": "0.3.0-rc.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.atilaahmettaner/tradingview-mcp",
+      "version": "0.9.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.llpro/campus",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.pepelab/pepelab",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.hiddenstrip/hiddenstrip",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.239.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.threadctx-dev/threadctx-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.14",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/api",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "aero.avioverse/library",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.cpln/control-plane",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.llpro/campus",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "org.hominoport/hominoport",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.70.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PyModel/claude-agy-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.moelayyan90/xguard-open-verifier",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.4.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.atilaahmettaner/tradingview-mcp",
+      "version": "0.8.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.patchwell/patchwell",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.27",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.19",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.4.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.llpro.gt/ground-truth-worldwide",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gotsimplified/csv",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.16",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.30",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.patchwell/patchwell",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.patchwell/patchwell",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.patchwell/patchwell",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.llpro.agentrecord/agent-record",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.llpro.gt/ground-truth-worldwide",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.21",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.29",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.22",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.15",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.25",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.threadctx-dev/threadctx-mcp",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.zodiacs-org/zodiacs",
+      "version": "0.6.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.threadctx-dev/threadctx-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.atilaahmettaner/tradingview-mcp",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.workers.pomlabs.pom-data-api/bilibili-scraper",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.20235106-huynk/rosettex",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tr3e/tr3e",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.31",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.musharna/breedsim-mcp",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.cpln/control-plane",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.13",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pkolawa/mcp-krs-poland",
+      "version": "1.0.11",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ierehon1905/parcad",
+      "version": "0.0.12",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.tinify/mcp",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    }
+  ],
+  "new_version_records": 3559,
+  "vanished_version_records": 0
+}
