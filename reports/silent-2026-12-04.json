@@ -1,0 +1,1247 @@
+{
+  "from": "2026-12-03",
+  "to": "2026-12-04",
+  "compared_version_records": 320106,
+  "silent_edits": [
+    {
+      "server": "io.github.writerslogic/warm-mcp",
+      "version": "0.1.8",
+      "transitions": [
+        "package_registry_switch",
+        "package_identifier_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "88959f5ef6761d03a590bed6c5263fcfd15ab419d7ec859eacbb68ad6f5648f8",
+      "new_content_hash": "261ffdbc0f9609ac65da921b743d1440c502292f44a0a0e17548cdbfaed577f0"
+    },
+    {
+      "server": "io.github.writerslogic/warm-mcp",
+      "version": "0.1.7",
+      "transitions": [
+        "package_registry_switch",
+        "package_identifier_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "5d17537d2300fbf77694b5f67189a01d8bc7869bbf27541e5463e304ba1d93a4",
+      "new_content_hash": "5fa438dd5dc853910923863552af0307640dc08e69922fa826c7cd799594f0ec"
+    },
+    {
+      "server": "io.github.writerslogic/warm-mcp",
+      "version": "0.1.5",
+      "transitions": [
+        "package_registry_switch",
+        "package_identifier_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "fece33bc14d1b224e779fa6a157a91362c88c3e36fc94c16fef8f1ecf0e7c2b5",
+      "new_content_hash": "6226197409ab980e4f641a925ff300a1242646377107495fadc50f15424a34a0"
+    }
+  ],
+  "silent_edit_count": 3,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.4.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.14",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.20.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.240.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.10.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.luckdrop/luckdrop",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "no.apier/mcp",
+      "version": "2026.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.fean-developer/mongodb-readonly-mcp",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.4.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.10.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.12.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.claude-did-this/access-gateway",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ltd.qianyuan/qy-evolution",
+      "version": "4.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.70.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ltd.qianyuan/qy-evolution",
+      "version": "4.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.airsurf/airsurf",
+      "version": "1.6.30",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.10.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.cotlet/rently",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.70",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.13.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.RedDateTech/realagent-mcp",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.11",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.botwatercooler/botwatercooler",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.4.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.5.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.6.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.13",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.4.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.membase/membase",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.soyeladice-svg/burs-ia",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.arimathe/iddaoffice",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/aidemd",
+      "version": "0.21.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.coinprice/mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Fractal-Neurons/pacta",
+      "version": "0.1.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.20.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Hashlock-Tech/hashlock",
+      "version": "1.16.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.20.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "it.proofprofile/proofit-free",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.UmbertoBiz/pinin",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.6.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.youtubevideototranscript/youtube-transcript",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.7.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.workers.restockalarm.token-safety-mcp/token-safety",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.11.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.12",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.17.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.bestaithings/directory",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.4.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.skulayer/skulayer",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.thedeadliner/deadliner",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PiotrZapolski/booksy-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.workers.restockalarm.token-safety-mcp/token-safety",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.19.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "org.getopenmortgage/openmortgage",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.UmbertoBiz/pinin",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PiotrZapolski/booksy-mcp",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "0.1.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.skulayer/skulayer",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.4.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.3.14",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.1.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.15.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.16.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "win.traderoll/traderoll",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.writerslogic/holographic-memory-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "no.apier/mcp",
+      "version": "2026.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.UmbertoBiz/pinin",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PiotrZapolski/booksy-mcp",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.3.15",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/aidemd",
+      "version": "0.24.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.20.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.cotlet/rently",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.20.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.14.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.LeonUli/songbrain",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.writerslogic/holographic-memory-mcp",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "1.1.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.PiotrZapolski/booksy-mcp",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "no.apier/mcp",
+      "version": "2026.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.twitterapi/mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "xyz.trusteed/mcp-gateway",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.1.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "it.oltreilsolco/dati",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.cubelv/cubelv",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.6.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.UmbertoBiz/pinin",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "it.proofprofile/proofit-free",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.4.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.12happyhq/12happy-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.AZERIA-IT/pluia",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.10",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "org.getopenmortgage/openmortgage",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/aidemd",
+      "version": "0.21.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "co.getclippy/clippy",
+      "version": "4.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.cotlet/rently",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.membase/membase",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.20.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "tools.agent402/agent402",
+      "version": "0.18.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.writerslogic/holographic-memory-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.airsurf/airsurf",
+      "version": "1.6.21",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tartanhq/hypersync",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.19.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.6.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.4.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.gratise/glamour",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.6.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.RedDateTech/realagent-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.pairtrace/cairn",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "no.apier/mcp",
+      "version": "2026.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "site.varaapp/vara",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.17.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.botwatercooler/botwatercooler",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.importly/importly-mcp",
+      "version": "1.0.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/aidemd",
+      "version": "0.22.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "it.proofprofile/proofit-free",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "it.proofprofile/proofit-free",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ivanolegvak/sonar-mcp",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.coinprice/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.youtubevideototranscript/youtube-transcript",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.18.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PiotrZapolski/booksy-mcp",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.6.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.superlcr/bilibili-huasheng-video",
+      "version": "0.5.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.indexone/mcp",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.borossdaniel/oneshot",
+      "version": "0.5.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.11.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.lostsh/pixclia",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kanywst/mcp-opa-authz",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/aidemd",
+      "version": "0.23.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mitsuashi/habitat",
+      "version": "1.0.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aidemd-mcp/server",
+      "version": "0.5.7",
+      "from": "active",
+      "to": "deprecated"
+    }
+  ],
+  "new_version_records": 8025,
+  "vanished_version_records": 0
+}
