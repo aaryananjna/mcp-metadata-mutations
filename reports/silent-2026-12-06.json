@@ -1,0 +1,5653 @@
+{
+  "from": "2026-12-04",
+  "to": "2026-12-06",
+  "compared_version_records": 328131,
+  "silent_edits": [],
+  "silent_edit_count": 0,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.zsign/zsign",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.31.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.withvibe/withvibe-roadmap",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.28.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/free-crypto-news",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.25.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.18.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.datatoolsforall/secretary-of-state-business-search",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.14-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eng-mohaemad/folosat-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.41",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.9.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.meshpop/mpop",
+      "version": "4.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Dijinlong/longai-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.keytwig/keytwig",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Amalgix-io/Amalgix",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Lime-code09/limon-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ihen404/x402-express",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/substack-markdown-rag-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.15.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.lanbass869-cell/memtether",
+      "version": "0.1.0a40",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.lanbass869-cell/memtether",
+      "version": "0.1.0a31",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mynona/raumnebenan-mcp",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.COSAI-Labs/toolpipe-mcp-server",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kuhumcst/dannet",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Enreign/pagerunner",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.15.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.hivisaisolutions/ai-visibility-check",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.mangofolio/investbrain",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.11.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.getgapup/gapup-mcp",
+      "version": "0.2.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.9.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.31.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.comil27/etsy-tags-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mahope/passiv-mcp",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.annibale-x/webshift",
+      "version": "0.2.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.MauriceIsrael/SmartMemory",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.17.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.CraftyCrow-Co/crafty-form-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Ayush-yadav11/quillrag",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.followtz/intent-runtime",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.GitHub30/qiita-mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.28.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jkakar/cookwith-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.attnstack/codegraph",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paarths-collab/github-pr-context-mcp",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.x-monk/webshift",
+      "version": "0.2.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sushruth/zen-devtools-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.27.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Rumblingb/agentpay-sentinel-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.13.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.carstrikeAU/carstrike-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.42.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.26.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sparrow84001/mcp-seo",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zkeviny/mgc-blackbox",
+      "version": "1.4.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.25.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.47.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.12.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.16.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/claude-chat",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ptyagiegnyte/egnyte-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.gxc/gaussdb-ro-mcp",
+      "version": "0.2.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/france-sirene-bodacc-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.withvibe/withvibe-voter",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.24.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.bitterdev/dropscan-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.marcioyoshida/outage-me",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.AlgoVaultFi/crypto-quant-signal-mcp",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sotashimozono/doiget",
+      "version": "0.8.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nicglazkov/commutescout",
+      "version": "2.146.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Yash-0620/postgres-mcp-secured",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codyard/winbridgeagent",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.noahgift/depyler-mcp",
+      "version": "3.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Tyox-all/mund",
+      "version": "0.1.11",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.23.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.26.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kmatata/zillow-leads-property-data",
+      "version": "1.0.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.honeytones/idios",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.proxy-intell/facebook-ads-library",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.37.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.7-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sasikumarlilly/test-mcp-server",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.24.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/dataset-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Argentic-AI/argentic",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/google-adwords",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.joinQuantish/polymarket",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/google-analytics",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.MCPVOT/mcp-agentic-wallet",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.6-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.workers.stratcheck-ai.neutrino-x402-api/strategy-check",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Th3Slack3r/urflrealtor-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pubnub/mcp-server",
+      "version": "1.0.106",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/zongyuan-root-agent",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.VibeProgramm/kwin-mcp",
+      "version": "0.8.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.shadowcursor/shadowcursor",
+      "version": "1.1.17",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.teamstation/teamstation-ai",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.43.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.38.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.VoxNode-ux/nullwire-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zkeviny/mgc-blackbox",
+      "version": "1.4.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.10-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.seob5285-alt/stateless-math-worker",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.24.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mynona/raumnebenan-mcp",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.JimmyWangJimmy/doubao-remote",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.21.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/mengfu",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kehsiaocuba-ux/fedit",
+      "version": "1.12.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.20.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.netdata/mcp-server",
+      "version": "2.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.11-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.21.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.18-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/us-sam-gov-contracts-grants-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.bitemporal/pit-parquet-catalog",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.34.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.47.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.attnstack/codegraph",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Swathi-MuraliSrinivasan/tavily-mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.VoxNode-ux/nullwire-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.renaat-s/pyresec-agent",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.attnstack/codegraph",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mahope/passiv-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Juniper/routing-director-mcp-server",
+      "version": "2.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.markoskarllos-netizen/aetherintel-marketplace",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.lignertys/reddit-insights-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.26.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.23.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.acromoney888/jobdonebot",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.TiM00R/remote-terminal",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.noahgift/pmcp",
+      "version": "1.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.emnbc/budget-tracker",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.annibale-x/webshift",
+      "version": "0.2.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "co.milemarker/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "tools.agent402/agent402",
+      "version": "0.20.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.21.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.olgasafonova/mediawiki-mcp-server",
+      "version": "1.24.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.alejandrosml/timbre",
+      "version": "0.7.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.meshpop/meshdb",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.cotlet/mailshake",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.30.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.navid72m/vps-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sudohnim/eidolon",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/dataset-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.vinaybhosle/freightgate-mcp-server",
+      "version": "2.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.gatetest.www/gatetest",
+      "version": "1.56.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.16.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.joinQuantish/limitless",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munispot/municipal-data",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.honeytones/idios",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.29.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.23.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.danmartuszewski/hop",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "0.34.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.29.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.27.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/jiushu-governance",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.51",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.heintonny/keycloak-mcp.test",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.COSAI-Labs/toolpipe-mcp-server",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.maroondlabs/sourcebook",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "cash.flat/flatcash-mcp",
+      "version": "3.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.oxgeneral/tolk-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.oguz-kagan-gocmez-edu/apple-calendar-mcp",
+      "version": "0.4.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.vardior9/apiiro",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.danpeig/plutocalcdesigner-mcp",
+      "version": "2.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.proxy-intell/google-ads-library",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.accentist/buyking-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.asanabrial/estigia",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.21.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.38.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/rash",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.meshpop/wire",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.17-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.valter-araujo/outlook-mac-mcp",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.shkyyy18/mi-fitness-data-bridge",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.hopx-ai/hopx-mcp",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sparrow84001/mcp-seo",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.39.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.17.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.reinartz/gannet-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.meridianlabssoftware/competitor-keywords",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pubnub/mcp-server",
+      "version": "1.0.104",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.35.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.dgtalquantumleap-ai/ebenova-legal-docs",
+      "version": "1.2.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.targeteddesignagency-blip/discord-reader",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.karanb192/reddit-buddy-mcp",
+      "version": "1.0.6-test.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.4.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.2.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.kilnvm/devsecops-sandbox",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.18.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.31.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Quant-M2M/API-Quant-M2M",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.spawndra/genesis-tools",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Chris85appding/unified-offer-protocol",
+      "version": "2.0.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.netdata/mcp-server",
+      "version": "2.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.7.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.asanabrial/estigia",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.20.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pforge",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.31.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.26.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.connected-paths/paid-ads",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.trencinodin-stack/arcstone-mcp-sidecar",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "1.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.28.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.9.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.retailbox-automation/clickup-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ZidingWang/eis-analysis-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mrpkk/soma-protocol",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.31.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.OtherVibes/mcp-as-a-judge",
+      "version": "0.3.12",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/namecheap",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.naruminho/synod-council",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.OtherVibes/mcp-as-a-judge",
+      "version": "0.3.13",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kascada/logmcp",
+      "version": "0.7.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.singhpratech/crimson-crab-mcp-template",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.31.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jkakar/cookwith-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.beepometer/eve-board-computer",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.gxc/gaussdb-ro-mcp",
+      "version": "0.2.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/xactions",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/prediction-markets-odds-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ruvnet/ruv-swarm",
+      "version": "1.0.18",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Ansarii/zero-trust-gateway",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.miroapp/mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.chaincontext/nlocq",
+      "version": "0.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AlgoVaultFi/crypto-quant-signal-mcp",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.lanbass869-cell/memtether",
+      "version": "0.1.0a39",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.8.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.29.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.comil27/debt-payoff-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.32.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Ernesmar/trust-layer",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.VibeProgramm/kwin-mcp",
+      "version": "0.8.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.x-hannibal/webshift",
+      "version": "0.2.14",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.proxy-intell/linkedin-ads-library",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.30.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/grok-image",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.44.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.5.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.6.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.imMamdouhaboammar/PrePilot-Agency-Suite",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Javijur/kymoscope",
+      "version": "0.3.15",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.38.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.oguz-kagan-gocmez-edu/apple-calendar-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.QAtlasHub/doiget",
+      "version": "0.8.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.hbhqq9/bde-score",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ilo415/research",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/substack-markdown-rag-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.21.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.lanbass869-cell/memtether",
+      "version": "0.1.0a30",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.1-rc.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.27.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "network.moonbeam.next/x402-clashofcoins-com",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kascada/logmcp",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mouseart2025/china-context-mcp",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "1.10.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tomohiro-owada/devrag",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.42.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.andesstriker/yahoo-mail-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.18.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.abhishek2432001/deeprepo",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.angelnicolasc/graymatter",
+      "version": "0.15.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jiahuamld/wavesurge",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "help.agentpay/agentpay",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.joinQuantish/kalshi",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jcpsimmons/granola-search",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.19.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.singhpratech/crimson-crab-mcp-template",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.33.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/defi-agents",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.marcioyoshida/outage-me",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.zero-abd/llmmcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.42",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.bitterdev/pdf-letter-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.12.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Chris85appding/unified-offer-protocol",
+      "version": "2.0.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.5.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.MvikManners/aw1-circuit-breaker",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sasikumarlilly/test-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.26.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mynona/raumnebenan-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.29.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.52",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.trivago.mcp/mcp",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.9-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.afghanfansmedia-ai/songcheck-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flt1milize/deepseek-pdf-reader",
+      "version": "5.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.34.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.student920/face-recognition-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.42.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.trivago.mcp/mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.32.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Pranavj17/mcp-server-graylog",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.trencinodin-stack/arcstone-mcp-bridge",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.32.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sinewaveai/agent-security-scanner-mcp",
+      "version": "1.4.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.12.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.12-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.bitemporal/pit-parquet-catalog",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.proxy-intell/tiktok-ads-library",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/eu-public-tenders-ted-boamp-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.code-with-brian/vettly",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.41.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.containers/kubernetes-mcp-server",
+      "version": "0.0.50",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.naruminho/synod-council",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.koki-socialgist/decixa-mcp",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.followtz/mcp-utils",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.miroapp/mcp-server",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.16.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Chris85appding/unified-offer-protocol",
+      "version": "2.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zzzjy765/glint-meet",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.miroapp/mcp-server",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.27.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.COSAI-Labs/toolpipe-mcp-server",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Writehand-AI/productised",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Javijur/kymoscope",
+      "version": "0.3.17",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.1-rc.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/gpt-chat",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.emnbc/budget-tracker",
+      "version": "0.7.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sparrow84001/mcp-seo",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.leshchenko1979/fast-mcp-telegram",
+      "version": "0.4.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.linggen/linggen",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pdaxt/pqvault",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/moco-dmv",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.29.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.datagoosedev/spain-borme-registry-mcp",
+      "version": "1.0.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Goatleaf12/fuin-oni",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mbtest870-ctrl/agenza",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.hopx-ai/hopx-mcp",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.47.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.53",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.16.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.20.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Rumblingb/agent-wallet-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.25.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.16-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.dgtalquantumleap-ai/ebenova-legal-docs",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.70.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.marcioyoshida/outage-me",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.detection-forge/agentic-detection-lookups",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.29.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.scriptmasterlabs/sml-x402-agent-wallet",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.gatetest.www/gatetest",
+      "version": "1.56.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.koraynar/trendyol-seller-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/extract-llms-docs",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.242.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.prilago/lp-intelligence",
+      "version": "3.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.bitemporal/pit-parquet-catalog",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.28.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.maroondlabs/sourcebook",
+      "version": "0.9.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mynona/raumnebenan-mcp",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sotashimozono/doiget",
+      "version": "0.8.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/pexels",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.meshpop/vault",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.websitesensei.forge/agent-bounty-board",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.8-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.21.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mynona/raumnebenan-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.45.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.10.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mcpware/logoloom",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/zongyuan-axiom",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.tickstem/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zero-abd/llmmcp",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.asanabrial/estigia",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sparrow84001/mcp-seo",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/gpt-image",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.cotlet/mailshake",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Advocate-Cloud-Solutions/clio-mcp",
+      "version": "0.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.agentgraph-co/agentgraph-trust",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.puneethdc99/dotnetsearch",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-tools",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mahope/passiv-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/solidity-compiler",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/free-crypto-news",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/moco-dmv",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.datagoosedev/sec-edgar-funding-insider-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paarths-collab/github-pr-context-mcp",
+      "version": "0.2.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.annibale-x/webshift",
+      "version": "0.2.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AkynZH/pash-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.14.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.30.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Aimino-Tech/fast-html-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paarths-collab/github-pr-context-mcp",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.TiM00R/remote-terminal",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.gatetest.www/gatetest",
+      "version": "1.56.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.hopx-ai/hopx-mcp",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.39.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.QAtlasHub/doiget",
+      "version": "0.8.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.11.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.6.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.22-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.6.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.14.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BenjaminJ/enterprise-mcp-gateway",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.koki-socialgist/decixa-mcp",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.linggen/linggen",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.27.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/spain-borme-registry-mcp",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.nirholas/crypto-tools-registry",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.linggen/linggen",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.GoldMineX/agent-token-stripper",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.12.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.cloudploy/cloudploy",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Bitfloo/mailoo",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Goatleaf12/jolt",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.comil27/solrisk-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kiransth77/aionmcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.26.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zzzjy765/ottersnap",
+      "version": "0.3.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "app.floot.via-router/via-gateway",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Techmatic-sys/indiamart-mcp-server",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.olgasafonova/miro-mcp-server",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.20-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Advocate-Cloud-Solutions/filevine-mcp",
+      "version": "0.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.26.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sudohnim/eidolon",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.antuelle78/weather-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.50",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "xyz.dolbycinematracker/dolby-cinema-tracker",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.x-hannibal/webshift",
+      "version": "0.2.13",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Aboudjem/sniff",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.gatetest.www/gatetest",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.MauriceIsrael/SmartMemory",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.18.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.1-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.maroondlabs/sourcebook",
+      "version": "0.9.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.36.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.28.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.26.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tb0hdan/wass-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.bitterdev/simple-support-system-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.34.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.SamayW/scope-video-engine",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.26.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.32.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ru.meetslava/hr",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Lungshot/ninjaone",
+      "version": "1.2.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.complyme.mcp/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.23.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.34.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.33.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.qg-aramai/coremodels",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.danpeig/plutocalcdesigner-mcp",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "org.aquaview/aquaview-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.x-hannibal/webshift",
+      "version": "0.2.11",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.brocamp/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Muvon/octocode",
+      "version": "0.11.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.angelnicolasc/graymatter",
+      "version": "0.16.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.dexcom-inc/argocd-mcp",
+      "version": "0.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nikolayds/fintel-discovery",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.35.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.spawndra/genesis-tools",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.xieyuschen/gopls-mcp",
+      "version": "1.0.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ggozad/haiku-rag",
+      "version": "0.12.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ggozad/haiku-rag",
+      "version": "0.11.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmcp",
+      "version": "2.22.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Disseveru/cogfall",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Chris85appding/unified-offer-protocol",
+      "version": "2.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.23.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.24.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.heyrole/heyrole",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.datagoosedev/wayback-archive-intel-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.investhive/server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zzzjy765/ottersnap",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.shafarenkacfi/mcp-server-registration",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.GitHub30/zenn-mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.21.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.22.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Adessoadesso/panoramic-ireland-booking",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.14.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/zongyuan-root-sync",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.targeteddesignagency-blip/shared-bridge",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.soren/games",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.27.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/crypto-market-data",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.4.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "capital.hove/read-only-mysql-mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Goatleaf12/oagent-units",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.VibeProgramm/kwin-mcp",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Alejandro-M-P/git-courer",
+      "version": "2.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.oguz-kagan-gocmez-edu/apple-calendar-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.saksham-gagneja-indxx/aphelion",
+      "version": "0.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.5.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/tool-discovery-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.transcriptapi/tubescribe",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.prilago/lp-intelligence",
+      "version": "3.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.followtz/mcp-utils",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.RodrigueDev13/obambu-cpanel-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.0.13",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AlgoVaultFi/crypto-quant-signal-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.honeytones/idios",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.paiml/pmat-agent",
+      "version": "2.121.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.24.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/france-sirene-bodacc-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.1-rc.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "help.agentpay/agentpay",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.gxc/gaussdb-ro-mcp",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.11.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "tax.terminal/filing",
+      "version": "0.347.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.11",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.28.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mouseart2025/china-context-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ptyagiegnyte/egnyte-remote",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.oogdevs/clawtube-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "help.agentpay/agentpay",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.NotAisu/allyproof",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.vinur1992/testing_repo",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.11.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.COSAI-Labs/toolpipe-mcp-server",
+      "version": "1.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.29.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.meshpop/vssh",
+      "version": "3.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.25.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.32.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Lohithry/divlens",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.marcioyoshida/outage-me",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.codeChap/mysql",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.1-rc.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.OfficialTanishSharma/agentos",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.7.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.asanabrial/estigia",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.VoxNode-ux/nullwire-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.29.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tushariitr-19/patents-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/earn-dataset-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Rumblingb/agentpay-gateway-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pdaxt/agentos",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.5.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.22.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.naruminho/synod-council",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mldotink/mcp",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.hjain-perforce/p4mcp-server",
+      "version": "2025.1.2830393",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.6.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Pranavj17/mcp-server-graylog",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Muvon/octobrain",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.keytwig/keytwig",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.33.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Anandb71/arbor",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/zongyuan-gateway",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.accentist/buyking-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.x-hannibal/webshift",
+      "version": "0.2.12",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.koraynar/doc-extract-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.12.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/grok-chat",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.42.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/eu-public-tenders-ted-boamp-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.valter-araujo/outlook-mac-mcp",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.23.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/pump-fun-sdk",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jangtrinh/design-os-3d-blender",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Zayden16/whoop-mcp-server",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.32.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.14.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.up2itnow0822/webmcp-sdk",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.26.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.36.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.workers.stratcheck-ai.neutrino-x402-api/strategy-check",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.11.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.36.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.woodystory/cad-mcp-for-autocad",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.30.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.25.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.54",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.38.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.cotlet/mailshake",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.16.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.18.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.23.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/grok-video",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.2-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AlgoVaultFi/crypto-quant-signal-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/solana-research-library",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tanbopiao/agent-eval-engine",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.24.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.meshpop/radiomcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.25.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/mcp-notify",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tb0hdan/wass-mcp",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ArcadeData/arcadedb",
+      "version": "26.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Amalgix-io/Amalgix",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.KSym04/limpet",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.17.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.28.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Alejandro-M-P/git-courer",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.35.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.singhpratech/crimson-crab-mcp-template",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Damien829/aipaygen",
+      "version": "2.7.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ayush-yadav11/quillrag",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "0.32.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.31.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.18.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.honeytones/idios",
+      "version": "2.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.danpeig/plutocalcdesigner-mcp",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.QAtlasHub/doiget",
+      "version": "0.8.10",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.5-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.37.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.32.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kehsiaocuba-ux/fedit",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Muvon/octofs",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.kilnvm/devsecops-sandbox",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.S2TConsulting/accelerators",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.3-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.19-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.yaos/limeflight-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AlgoVaultFi/crypto-quant-signal-mcp",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.digitalnomadindex/coliving-search",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.gatetest.www/gatetest",
+      "version": "1.56.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.18.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Aboudjem/ui-ux-suite",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.foxxx009/x402-tools-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Ashfaqbs/apache-flink-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.orhanbalci/droidprobe",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.15-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.1-rc.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Rumblingb/agent-audit-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.OfficialTanishSharma/agentos",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jkakar/cookwith-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zkeviny/mgc-blackbox",
+      "version": "1.4.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.martinX308/synplex",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.80call/80call-vos",
+      "version": "0.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.25.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "org.p31ca/oasis-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.oguz-kagan-gocmez-edu/apple-calendar-mcp",
+      "version": "0.4.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.22.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "1.2.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.flarco/sling-cli",
+      "version": "1.4.24",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.abbey133710/notes-38459",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.17.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.17.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.attnstack/codegraph",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.21.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/sec-edgar-funding-insider-mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kascada/logmcp",
+      "version": "0.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.thealidev/dmcps",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/burs-ia",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "active"
+    },
+    {
+      "server": "io.github.beepometer/eve-board-computer",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "0.34.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Adrninistrator/java-all-call-graph-server",
+      "version": "0.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/agent-browser",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.x-hannibal/webshift",
+      "version": "0.2.10",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.14.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.34.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.13-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.7grounds/fedlex-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.relayger/messaging",
+      "version": "0.13.25",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.gobrewing.os/go-brewing",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.22.1-rc.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.24.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/repo-intel",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.koki-socialgist/decixa-mcp",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.38.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.22.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.46.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/uk-companies-house-registry-mcp",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kridaydave/file-organizer",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.13.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.annibale-x/webshift",
+      "version": "0.2.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.uplinkswitch/mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.6.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.qg-aramai/coremodels",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.26.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.4.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.15.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.18.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.followtz/intent-runtime",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.billy12151/memory-arbiter-mcp",
+      "version": "0.17.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.xieyuschen/gopls-mcp",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.OwenMaine/dockase-legal-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mahope/passiv-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.20.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.MvikManners/aw1-circuit-breaker",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.theluckystrike/freelance-rate-calculator",
+      "version": "0.22.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.11.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zzzjy765/glint-image",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.bitterdev/pixelletter-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.avabuildsdata/mcp-us-business-data",
+      "version": "1.9.44",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Adessoadesso/panoramic-ireland-booking",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.7.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.oxgeneral/agentmem",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.netdata/mcp-server",
+      "version": "2.7.1-1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.32.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.RileyCraig14/nexus-financial",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Zayden16/whoop-mcp-server",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.29.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.41.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.18.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/sperax-crypto-mcp",
+      "version": "0.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.23.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia-utils",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.OtherVibes/mcp-as-a-judge",
+      "version": "0.3.14",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/earn-bounty-scanner",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.aryaminus/astro",
+      "version": "2.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.33.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.hopx-ai/hopx-mcp",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/us-sam-gov-contracts-grants-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Yash-0620/postgres-mcp-secured",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.horizon-pulse/horizon-pulse",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.4-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DevsHero/ShadowCrawl",
+      "version": "2.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Muvon/octocode",
+      "version": "0.13.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.CraftyCrow-Co/CraftyFormsMCP",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "xyz.dolbycinematracker/dolby-cinema-tracker",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/uk-public-tenders-ocds-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.workers.stratcheck-ai.hookrelay-edge/webhook-relay",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.36.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ptyagiegnyte/egnyte-remote",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.7.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.kascada/logmcp",
+      "version": "0.7.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.23.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tickerz/tickerz",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.12.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.30.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/dataset-mcp",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.17.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.neverinfamous/memory-journal-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/github-to-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.20.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.whoyoujoshin/aether-wallet",
+      "version": "0.2.21-testnet",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.10.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.9.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/fable",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.19.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.soyeladice-svg/bursia",
+      "version": "0.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.bryanjbelanger/desktop-hypervisor-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.getsingularis/singularis",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AgenTeam-AI-2026/mcp-apollo",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Synclub-tech/synclub-dxt",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.21.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.GitHub30/note-mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.bg4ff8mtdn-dotcom/ownership-attestation-protocol",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.connected-paths/mcp-social",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.17.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.28.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/pump-fun-sdk",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sparrow84001/mcp-seo",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.14.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sotashimozono/doiget",
+      "version": "0.8.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.oguz-kagan-gocmez-edu/apple-calendar-mcp",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.AION-Analytics/aion-indian-market-intelligence",
+      "version": "1.0.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Aelindra/mobile-agent-harness",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.2.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.gxc/gaussdb-ro-mcp",
+      "version": "0.2.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.5.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.23.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.xieyuschen/gopls-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.munimcp/municipal-permits",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Javijur/kymoscope",
+      "version": "0.3.12",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.27.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.lemongauge/used-car-reliability",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Javijur/kymoscope",
+      "version": "0.3.13",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.danpeig/plutocalcdesigner-mcp",
+      "version": "2.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.noahgift/ruchy-mcp",
+      "version": "3.67.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nathishdev-netizen/dida-mcp-server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.22.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pm577/forge-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.makar52nn2016-jpg/money-reactor",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synapbus/synapbus",
+      "version": "0.14.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.QuasarG/taste-bank",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.38.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cartesia-ai/cartesia-mcp",
+      "version": "0.33.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "org.aquaview/aquaview-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zhowe-designs/relay-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.40.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.COSAI-Labs/toolpipe-mcp-server",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.COSAI-Labs/toolpipe-mcp-server",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.73",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.NotAisu/allyproof",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tanbopiao/evidence-gate",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.puneethdc99/dotnetsearch",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.gatetest.www/gatetest",
+      "version": "1.56.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Amalgix-io/Amalgix",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ItsMalware/librarian-nexus",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.33.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/dataset-mcp",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sotashimozono/doiget",
+      "version": "0.8.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.31.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nczntb-wq/ihealed",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.containers/kubernetes-mcp-server",
+      "version": "0.0.51",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.gobrewing/go-brewing",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.zenitheditor/zenith",
+      "version": "0.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sachin-shetty/egnyte-ai-samples",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.slfguardian/slf-guardian-mcp",
+      "version": "1.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.VoxNode-ux/nullwire-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.rsys-vtiwari/weather-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.DorianChn/agent-canary",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.codeChap/google-image",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.grupo-avispa/dsr_mcp_server",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.puneethdc99/dotnetsearch",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.asanabrial/estigia",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Synlake-ai/mcp-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.30.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.smart-mcp-proxy/mcpproxy-go",
+      "version": "0.29.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ndl-systems/kevros",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.12.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.nirholas/universal-crypto-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.moosejudge/alces-mcp",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.13.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "network.moonbeam.next/ax1-vc",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.FgsiDev/edit-mcp",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jayjex/dataset-mcp",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.9.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.QAtlasHub/doiget",
+      "version": "0.8.9",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.achilliesbot/agentiam-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.37.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Rumblingb/agentpay-feed-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "0.31.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.datagoosedev/prediction-markets-odds-mcp",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "help.agentpay/agentpay",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zkeviny/mgc-blackbox",
+      "version": "1.4.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.15.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.synuns/flint",
+      "version": "1.32.0",
+      "from": "active",
+      "to": "deleted"
+    }
+  ],
+  "new_version_records": 6023,
+  "vanished_version_records": 0
+}
