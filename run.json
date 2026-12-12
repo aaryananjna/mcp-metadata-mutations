@@ -1,10 +1,10 @@
 {
-  "snapshot": "2026-12-09",
-  "pages": 3446,
-  "version_records": 344526,
-  "distinct_servers": 89812,
-  "new_blobs": 10932,
-  "states_opened": 14215,
-  "states_closed": 3843,
+  "snapshot": "2026-12-12",
+  "pages": 3549,
+  "version_records": 354889,
+  "distinct_servers": 93265,
+  "new_blobs": 10419,
+  "states_opened": 13804,
+  "states_closed": 3441,
   "duplicate_keys": 0
 }

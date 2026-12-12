@@ -1,0 +1,2722 @@
+{
+  "from": "2026-12-09",
+  "to": "2026-12-12",
+  "compared_version_records": 344526,
+  "silent_edits": [
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.52",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "5dc402cacff65fa23ee41a98ee6d1ecac33f2819d020bba1ab1da1e4b1c13731",
+      "new_content_hash": "9cf889ef84b42a95c730d77313453909b0798f198a0061c40c5e850db75002ad"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.47",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "607c6c314775cc3d39b21547800d93052634d2cabe6115149a743a0b66ae63c3",
+      "new_content_hash": "2055fbb9cc363aaf47673f6568eb12740a771dcee241aec882595719d412d80e"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.15",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "555e1fcc6d83d87b06b6f80d29dcefb0a582f737e17ac897b4fc93fca67f3f5d",
+      "new_content_hash": "2195ef5c47c0109083f6bdd1bab793ba60fb245b777576a889b807c16370d0d3"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.17",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "501f677d11e463a4d063f89fdc1ba2ec453a824d071ec69e2f6fd8def8012561",
+      "new_content_hash": "2350c92a07209e3406ae892cdfc1b2f1e665d2ed1e0ec22a0dc8e01dafe6cba8"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.28",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "97c9bdba1387e775ed3c2eda2434114cc31a044d38a6d42c417ee758fb6a19a0",
+      "new_content_hash": "52e74da7e1e56bde5d759fb1bd39a169ce9b5c63266d16db196e057cdd03ed2e"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.51",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "c34fd37b6ef1bd91cdacbcb9e8a51409124bebf9ca0ca2d854664bd26d937206",
+      "new_content_hash": "bb2e09cee20edd4e640417d3900c3632c3ad599192c79a3828be17bad39b4970"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.40",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "094ebedf87e6d083a194038c83149286907d1b573d93297b45906da2ec1e26f5",
+      "new_content_hash": "a33706d69be6b3f5bdf3d5e38d6785c456ee037fb1cf6163dceead732c72671c"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.31",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "47b7c238bdd234e464fc58dd84e0813b85686fe67061c77d9ae444b0174d17a9",
+      "new_content_hash": "dc713f29938df3161afaef97a8284189f3efba75f3014cacdf78b9f0ee39c3b6"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.8",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "0089fc9ad42c848002dc937c011800f1f2c440333c5b9b15bfceb6bebaf8d65b",
+      "new_content_hash": "0d0286c7da78f0980958a7c8adc9edbde908f540ee9bab41f518ef6597ea98b1"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.23",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "af2fe753585b2d7ddc0e32ae051c718bfb030ca628fbb08e82e6d4b4756a0cf9",
+      "new_content_hash": "77b93c9a3621bc13a33322d2a2b02a5c826fb3454d208ec4a5b6d1796f65c273"
+    },
+    {
+      "server": "io.github.JasmyLab-JANCTION/janction-render",
+      "version": "0.4.26",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "05a5e1a93740fa2c84602fb9fafbff822cd7c5028802e790b22d75fb21c570ae",
+      "new_content_hash": "f283413ea269edf608b3a4685057adae2e349038da3ce47c345a6b4b73053dce"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.5",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "0f25ea45862cd555fce22e3d8238a4188b003b5dd0a84e7ea0327bef8de26528",
+      "new_content_hash": "1e49ea2b4ed06bff883303e98011b6badb086cd4c6a778f246778e8137c9abfd"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.22",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "199fa4544599c9feaa742682e0085b84134c02b6581e6ff974e6a6d415651275",
+      "new_content_hash": "a0392edc145e61393334c587de51c83cb60f38c261cc6dc06a688521525461da"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.7",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "bd6d18d4bbb54e6e09e9cb7f84be2c6f4ce9276d5e0665b043850550452d3e9a",
+      "new_content_hash": "88f593b459dc9f87979f5956c7bf30b061a6f44a500adb5975a8cd66843b8d46"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.9",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "72e685be29a1a39fe2f689a72d1bbf49a20cfb9f6b2d88df7bbf76c0a5eb9ea1",
+      "new_content_hash": "0ce699e8c91526222382614589f067865cbe4e7e2c9195340918563f7ec69dfe"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.59",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "6bcc6cf7afec59c23de774c1a6ef723bed84e0aad07ede971707dde345d1df0c",
+      "new_content_hash": "340135dfa48d830eb75bee048c990ccba46c0324c2a1bd08dc8e844f3716b6bc"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.6",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "8d7bc2989ac98231a1488d3a90943a82db19ce2488eb78052f414df0d164146f",
+      "new_content_hash": "1768c92142500140bfa30f4d7dffc9009abb6d8ddccf90d88b49f541191ae4b4"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.39",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "5c383cbb944102f4414b5d543946a0d815913aef5e7e03e12e392991f05b534a",
+      "new_content_hash": "0986f9a6d3187707a69bec43e3b7e2b794e626b46ca947dc15ca59da47d95165"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.46",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "3042b02ae81a87e49c512e24b01f49a1f7ad8c9a308294354862b4ab3bd4d10a",
+      "new_content_hash": "dd4e368e034a7afd63620d3593a65ba26956a0a085f92c7e99745067617493c3"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.16",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "1b7b0aa48c21cc1fd52cfaf96150ca9abff986002aa850cfd27e6fa537ee3ae2",
+      "new_content_hash": "d31ebe88715614de5fc3b83edd0a5dd4318420009ee7948b53591f4291c6f09a"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.11",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "4390978381baed3d989015e7e20c0c90162970c6c9fec57845796ebb7a376251",
+      "new_content_hash": "2aa6b179bd2486103913615fcd3a28e98c5037900422320e2051afe9a7ee127a"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.29",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "ddfd45bd5343f4c26c72a5e7e0fc6621c7f389df226d02abedbf95c4a54baed1",
+      "new_content_hash": "9ab276f08d8af0dbf6cd1f7e510d349281d756268820be69b9658120481a23b4"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.34",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "4d3d7a7aa9189dec3907351093909e409b7da125b53a4e893ba7503f7204860e",
+      "new_content_hash": "cf6201dc357ee3c043fe187bced00c5597c027e5c0a66d93a5013e9e22f651cc"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.19",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "7063b677963b6425fc38a75358495af7dd5cd5bdd08df575d5270e24606fbee6",
+      "new_content_hash": "65bfda45890e52fd2f34b121d3f4c504835f4e402bf098c6c372a5e4ff8e95da"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.42",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "31d241a60ef8cc0a5340f3d0a67099b4875193785c90e239f70c885f4bc8cad3",
+      "new_content_hash": "ae541f4c1dd2bd62dce8185472cef31a34dd196609fcbf690f8dd2dd185aa8a1"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.38",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "e1cf4e258de158d755e8da4f6517bb95e5e8608c5b216059871a64527e0d5c9d",
+      "new_content_hash": "37ea645fc85322d3f825ccebefc85d4cf3f75ce9b565b17202f2085f393668b7"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.35",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "2c5e411bf9b27c1b4c8022ba29415058e112736c38be1da8edef0427009b8d41",
+      "new_content_hash": "11b5f1241f524b38576cc60b7d9a3b05604d38cc34f57a75d1c2e8147ea43121"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.57",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "8b4f0ab946b36059d29fd579e27e969c16c83e9ca7837687c9b673a12a6344bc",
+      "new_content_hash": "5ade1776aff884eb9024fe96a7837b605cfa0d1b911f0a0c012f844814d3d260"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.25",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "663d93431dc35f518379ed1acdcdd23394843285d8bba5da23a79de41d75aba3",
+      "new_content_hash": "28b9fe6d65c66347ea05a80102b1a7fa569de6c7d4eda1b5036fea60ecde1815"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.55",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "9d1a299631296bea5741ccd5177f75ff424181ad75a11931e7e1bbec982c24cb",
+      "new_content_hash": "3e69c2cd0125368b12d24ddc99b94b89562c9d23a32e5a319a6d37ff45328046"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.61",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "66102043b2dad1ed6318822ee985cf1fdbdd2d6282068c568f25c1bc3c160ae1",
+      "new_content_hash": "d9c00400a6df4e7d5ca9404967df9f8e899ba3c072aba5e28f86a6b07daee5a9"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.44",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "ef10fb9123ee37914da678b4cc3fd92295633fa8b7ced1f2c8df66d866481522",
+      "new_content_hash": "9de1a75fb058352bda56b4ac5af6960e14c649711f25b0f59b0b94c2a5625220"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.26",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "a0ebcac13e8f2cce4812b10729c08c50f297410035df4c207661eec3253b0acd",
+      "new_content_hash": "cdcd4db75c3c8044919eef151e606bb0216f8d7f6ea23dcdd8d5b12e835e4cf2"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.36",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "bc26481854b030bd1f7df0cec14e7bd19f9793de034d631cf7e894331423900e",
+      "new_content_hash": "79f5a4a558082acfd535caf3eeb9d1ee3256395b88ce34a05ea3d34674341cb3"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.60",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "16de7c05d254cfc93f24ca1139b65923ad3f202ba8d6fdfb2705fabfd8b83f4a",
+      "new_content_hash": "79b1ba52a9b6944800d598f8875edcc601f25dce679c33e24e906c39415d6aaf"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.14",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "b3c2759256a4853172bced5178c9c860512740ef14bcab44c197e8377fe79336",
+      "new_content_hash": "e847cb19534878d04303b1f0acac117dd779469342556059f38a224fdab6b9ed"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.10",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "d0694f6f524ff556eb778a5b534087f2f8b71a4a4195ea70af91484da92142e5",
+      "new_content_hash": "11519d45d7301d1cafbcaaea600f8a4a75d89fe6de918b6f4a6d3b4c4c16c4b1"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.24",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "579207098164a581e866c833a484a0d69a94808b78b724be388896c8be3a2734",
+      "new_content_hash": "9e3bdd17822cb4ac34cf01b2ddf09215376e4761ef05318e1eecfdbec235421d"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.41",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "ba5a1b1736f8440a7a0cee41ae38b4f767b3db8870f42fb375cb0d0a0e68c32b",
+      "new_content_hash": "06dee602339da42875f7ab11876269d50d5162d63851c164700a905860f5513b"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.50",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "d1c4e7501b96251d9238b32331d72ab050f3b9fd2070ba839a534fe9fea0eca5",
+      "new_content_hash": "8c8b4481b1fcafedce8285e4c51558d638704b8663f4114faaeff94071d94470"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.27",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "08dd8408c9055e74ef81b6e7991550b59e49834c3efc29a191f77d355e90e8e2",
+      "new_content_hash": "78a2cb635a78102a6a65d3fd0d8af7b94cefb3a6e0595895984358a3be52be86"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.53",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "40b7731c102cb3854cf6f7ee76e5ff2ee1f70a088cc27347ec70002572e4c5b1",
+      "new_content_hash": "0340cc45681d8543ced9f3193a2be178ea5d928269ee66ddc68302b0024c068f"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.12",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "e7399b0db4bb59b82ed0123f68e939f4825a503e4ec70ce4114ad70639777e94",
+      "new_content_hash": "c6e4cd201f5490658ed1c8e448cf0575d9475d69e96984e26ed7078cb0ac344f"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.37",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "5a767b242e8ac036dc152d584f7bc4d104e3650e2a43ef6d17f233dff54f88cd",
+      "new_content_hash": "341a5a0069f25b714277e86533f48845396bfca60161efab4de11d408c1952b1"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.54",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "a2f6ad0d357365f87069644372aeba20ebe67970819c2ee9a90979796756655d",
+      "new_content_hash": "f2cd46471428e6922169ac5576cd7c2017701bedb841d7d21cb431b6bedab8c8"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.48",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "2b70c1a2d0aa8e2a9607aff07a2ec84da635d74d742b82d1cfee0d58490605ee",
+      "new_content_hash": "e1958e015be3edad5fee8236c653f9654ff34194a4dbaf056fedee24258f0b4a"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.30",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "f33803fca42d3b4c58385f2a4c489711b4081b31545ec38f075f27df8de681fe",
+      "new_content_hash": "07ec7c96ece0793ff1086ec20bcfd9a28c906c08b58e5a68a1d2c7bc0c7af599"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.56",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "31ce0d1808aae62b9ba6ae5a89dd41060b615de2ca410416f812c8d81a4cb757",
+      "new_content_hash": "65aa6532322951f8b76813076deb77b113b0cfa5e3ecb993847a063485b1f81b"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.62",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "276da5f9062c30401506834a037c697a5db79c47db51ac924d516d054da9bb93",
+      "new_content_hash": "225c8d591dc2b03e7270b5e3fbc8ad9715189c55d6fc12d13ba2ab4e847e209a"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.33",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "2e025e43d12e61ad39020a9fc5ee07c04bcc9672a9f40e3a0974b619103a4be4",
+      "new_content_hash": "f128316d5b559d87a50959a459919251048de313884eda1d98d671a97d0758f9"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.58",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "b15dc9ef25fb6ab785e55a31e61d8f27f3fb900f352800fbd1625b36cdd8a254",
+      "new_content_hash": "258ad983fc0d6e4164ca572deef366bd1db3d6291286da6a7dbdf3d34c1e71b2"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.13",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "28524c233e1b25e9988e132fb5bfd6326bdbf62a4fb1d98c55eda6c9e976be5d",
+      "new_content_hash": "72193e5f4b196f03113c39db0a17ce87a7d9f32ac0230a0a9c8f88be9f13ae06"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.49",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "9ea4622c7780849cd36868a8945661d602adbb613f59bef78882bb312efb3a8a",
+      "new_content_hash": "fe5afe4cd310ce8bc05aadbb9cc3d7bd5613ddcd14fd4ca8fc320d5f3e79472f"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.18",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "eded1717f209516660ce5b572901c044819e7b8410eb627c6bea52131b40e9c7",
+      "new_content_hash": "b3973205bfec9e836dc94fd3ba677f97b39399cb34b921f95d41059968228ecc"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.43",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "97c1771b3814e0b59ef7ccc9cf6979b1064aaacf666879b1bea659e55d5b2bb9",
+      "new_content_hash": "0472687160677064eee7554a72b3fc8058e03d6152b1b5019e7bfec864d7fa75"
+    },
+    {
+      "server": "io.github.appwrite/mcp",
+      "version": "0.8.20",
+      "transitions": [
+        "transport_type_changed"
+      ],
+      "updated_at_moved": true,
+      "old_content_hash": "ad9157ccd1f50074f6b75583e5699f513b24c20eabc963bb405fad2837a1c760",
+      "new_content_hash": "d494349bdaec5aa7ebcd679d4e4b490c8afc792076b1a265cf2604e38c65723d"
+    }
+  ],
+  "silent_edit_count": 56,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.github.mellow-data/b2b-podcast-sponsor-audio-intel",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.agentmaru/agentmaru",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wulfcare/ai-brand-visibility",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.222.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.244.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aabiro/xcelsior",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "cn.lesiai/lesiai-insight",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.OrangeproAI/orangepro",
+      "version": "0.2.12",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "3.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.215.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aabiro/xcelsior",
+      "version": "3.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.70.13",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/groundtruth",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.3",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.193.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.datacircle/datacircle",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.237.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.solderwright/solderwright",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.230.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wulfcare/google-hotels",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.useordr/ordr",
+      "version": "0.1.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.2",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "2.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/millsheet",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.199.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PaidSync/paidsync",
+      "version": "2.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.189.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.224.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.truelook/truelook",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.finzdata/alpha-factory",
+      "version": "1.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "2.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.oyeh/oyeh",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "cn.lesiai/lesiai-insight",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.236.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.4.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.221.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.232.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.doverintel/wetware",
+      "version": "0.4.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mellow-data/us-state-deq-data-center-title-v-air-permits",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.242.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/requirements-desk",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.byimprint/public-guidance",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.economicsapi/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/linklamp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ing.compoundinterest/market-intelligence",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/nodehour",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/fluefold",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/colophon",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/firstmise",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.1.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.203.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.OrangeproAI/orangepro",
+      "version": "0.2.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.thetempleofdoom.argus/argus",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.22.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Odyssey365/mcp-server",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Odyssey365/mcp-server",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "jp.yomitasu/datasetsearch-jp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ing.compoundinterest/market-intelligence",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.192.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/commonstop",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.oyeh/oyeh",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.doverintel/wetware",
+      "version": "0.4.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "cn.lesiai/lesiai-audit",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.231.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.213.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.214.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Ramadan-ibrahim-eg/divctor",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.191.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.225.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.fdarkaou/peekpanda-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.root7-labs/sa-municipal-finance-mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.feedoracle/feedoracle-macro-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "3.0.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.211.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.6.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.rahulphenomenon/careermax",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.240.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.5.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.datacircle/datacircle",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.datacircle/datacircle",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.208.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.packetexchange/mcp",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.arvx/arvx",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/nodehour",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.226.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Odyssey365/mcp-server",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "online.meal-planner/public-recipes",
+      "version": "1.0.0-beta",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.htmlradar/share",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.10.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/plumbline",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.spacesOS-com/spaces",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PaidSync/paidsync",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.210.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.219.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.218.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.190.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/millsheet",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ua.com.fopilot/fopilot",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.arvx/arvx",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.asegurus/n11-dns-proof",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.225.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.233.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.spacesOS-com/spaces",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.201.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.22.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.solderwright/solderwright",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.primeguest.mcp/hotels",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.198.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.236.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "2.0.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Odyssey365/mcp-server",
+      "version": "0.1.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mellow-data/us-state-dot-bid-tabs-unit-prices",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/bayline",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.scrapiq/scrapiq",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "cn.lesiai/lesiai-audit",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.207.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "in.co.buildwright/compliance",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.238.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/decant",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "by.digitalpassport/registry-mcp",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.209.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.slides/slides",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aabiro/xcelsior",
+      "version": "4.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.190.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.thetempleofdoom.argus/argus",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "by.digitalpassport/registry-mcp",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.thetempleofdoom.hyperion/hyperion",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.189.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.205.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.solderwright/solderwright",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.228.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.217.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Odyssey365/mcp-server",
+      "version": "0.1.7",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.valialo/valialo",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.dytredline/vulkill-security",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.204.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "tools.agent402/agent402",
+      "version": "0.22.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.198.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "4.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/joinery",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "4.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.petraport/agent-commerce",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.206.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.200.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dk.elbilkompas/elbildata",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.root7-labs/govbidhub-mcp",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.236.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mellow-data/uk-companies-house-pdf-financials",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "trade.mcpify/mcpify",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.232.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.212.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ca.nlledger/nl-ledger",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.alejandrosml/timbre",
+      "version": "0.8.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.214.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.1.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.193.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.5",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/aseptway",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.hoghogh/chistara",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.214.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.loppee/loppee",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.220.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/stillleaf",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.PaidSync/paidsync",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.249.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/loadfactor",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "pro.dcast/dcast",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.216.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/quarterline",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "cn.lesiai/lesiai-insight",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "cloud.fuelai/mcp",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.199.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.227.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/latentmile",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.84",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.6.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PaidSync/paidsync",
+      "version": "2.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.10",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/colophon",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wulfcare/google-jobs",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.wellstatelabs/sb1150-screening",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.5",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.8",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "3.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "pro.dcast/dcast",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.odyssey365/mcp-server",
+      "version": "0.6.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.netconverter/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/chamfer",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.197.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.217.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.doverintel/wetware",
+      "version": "0.4.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.finzdata/alpha-factory",
+      "version": "1.12.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.hodoolabs/aitocall",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.augmentev/paseo",
+      "version": "0.1.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.216.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.PaidSync/paidsync",
+      "version": "2.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.239.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.2.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tinbox-labs/spawnpop",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "za.co.goseamless/seamless-shopper",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.The-Doxa-Way/doxa-mcp",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.solderwright/solderwright",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.guidestamp/guidestamp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/bayline",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.199.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.221.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.223.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/goodstanding",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.root7-labs/sa-municipal-finance-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "nl.digeo.desk2app/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "cn.lesiai/lesiai-audit",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.215.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.203.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/decant",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.221.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "agency.lona/trading",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.235.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.levismadar80-ship-it/mehamakor",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.217.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.workers.grokbot2020.token-scam-screen/screener",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.imperioutils/fisco-it",
+      "version": "4.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.219.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.riskcovery/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aabiro/xcelsior",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/nestproof",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/groundtruth",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "finance.genesispay/mcp",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.228.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wulfcare/google-flights",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.196.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.dytredline/vulkill-security",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.212.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.parrot-software-bc/polycracker-ecu",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.202.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "cloud.fuelai/mcp",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.augmentev/paseo",
+      "version": "0.1.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.241.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "finance.genesispay/mcp",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "cn.lesiai/lesiai-insight",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.6",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.2.1",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.JoyTruepath/truepath-office-mcp",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.solderwright/solderwright",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.solderwright/solderwright",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.219.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.229.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.HorizunGroup/horizun-revit-mcp",
+      "version": "6.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wulfcare/steam-reviews",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.195.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.6",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.mellow-data/corporate-ecommerce-brand-database",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.flipiq.marketplace/usale-marketplace",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.188.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sedis-ab/mcp",
+      "version": "1.1.4",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Sh0oya/bambu-wiki-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.23.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.elaichi/mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.236.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/decant",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.214.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.OrangeproAI/orangepro",
+      "version": "0.2.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "uk.co.londongoldexchange/uk-gold-calculator",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.234.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.243.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/plumbline",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.11",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/nodehour",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/loadfactor",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.3.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "com.newswithoutpictures/news",
+      "version": "1.0.0",
+      "from": "deprecated",
+      "to": "deleted"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.dytredline/vulkill-security",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.10.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "online.meal-planner/mcp",
+      "version": "1.1.0-beta",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.elaichi/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/tendmark",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.photo2ads/ad-studio",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Al0010/blitzscout",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.thetempleofdoom.hyperion/hyperion",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aabiro/xcelsior",
+      "version": "2.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "cloud.fuelai/mcp",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.sarnai/agent-output-verifier",
+      "version": "0.5.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.235.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/chamfer",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/gatherbatch",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.huddo/huddo",
+      "version": "0.9.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/joinery",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Super-Artifacts/super-artifacts",
+      "version": "0.194.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pipeworx-io/didit",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.agents-wiki/agents-wiki",
+      "version": "0.2.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "za.co.goseamless/seamless-shopper",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.loppee/loppee",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.238.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.OrangeproAI/orangepro",
+      "version": "0.2.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/commonstop",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.svetlovtech/capsa",
+      "version": "0.3.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.forevenza.services/goodstanding",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "nl.digeo.desk2app/mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.mapledhq/mapled",
+      "version": "0.21.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aabiro/xcelsior",
+      "version": "4.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Superbelt/super-artifacts",
+      "version": "0.236.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.forevenza.services/balconesapiary",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    }
+  ],
+  "new_version_records": 10363,
+  "vanished_version_records": 0
+}
