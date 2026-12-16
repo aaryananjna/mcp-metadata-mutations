@@ -1,0 +1,2065 @@
+{
+  "from": "2026-12-13",
+  "to": "2026-12-16",
+  "compared_version_records": 357930,
+  "silent_edits": [],
+  "silent_edit_count": 0,
+  "silent_edits_without_updated_at_bump": 0,
+  "silent_edits_not_reported_by_api": 0,
+  "status_flips": [
+    {
+      "server": "io.tooloracle/conductor",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-shaper-lite",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.32.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/policyoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.2.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.yeongjunyoo/studio001-agent-tools",
+      "version": "1.0.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aminshennan/sudan-atlas",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.inkujapanese/inku",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.ChrisChinchilla/vale-mcp",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.3.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.quartz24/verify",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.kijito/kijito",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gatherhq.synthetic/research-reports",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.33.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-repair-lite",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.zebbern/hacktricks-mcp",
+      "version": "0.3.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.kairo1/kairo-connect",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/hederaoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "eu.webrobot/webrobot",
+      "version": "2.14.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.TollWire/evidence-mcp",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/registeroracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.vemonet/openroute-mcp",
+      "version": "0.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/ampel",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.9.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/tidy-byte-tools",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.31",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "pl.topaimuza/ranking",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/leadoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.26.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Deesmo/arch-tools-mcp",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.Deesmo/arch-tools-mcp",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.33.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/json-repair-lite",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/tlpt",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.kairo1/kairo-connect",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.1alexander/ai-visibility-tracker",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.29",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-repair-lite",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.24.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/trustlayer",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.25.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "pl.testyangielskiego/testy",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.ribqa/sentinel-aleph",
+      "version": "2.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.37.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.kairo1/kairo-connect",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.38",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.35",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.ribqa/sentinel-aleph",
+      "version": "2.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.hermitsh/texts",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.35.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/researchoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tulimoa/platform",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/resilienceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/hash-lite",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "paris.mkl-avocat/callback",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.transcriptfetch/youtube-transcripts",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.25",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.18",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/changeoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "pl.infozwierz/zwierzeta",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/aml",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/schema-guess-lite",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.sonnaru/human-help",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.23",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.cryptyx-ai/cryptyx-mcp-server",
+      "version": "0.12.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/tidy-byte-tools",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/memeoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.bareun/bareun",
+      "version": "3.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Deesmo/arch-tools-mcp",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.10.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.transcriptfetch/youtube-transcripts",
+      "version": "1.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.19",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "xyz.peerlytics/peerlytics",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.8.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.41",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.transcriptfetch/youtube-transcripts",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.srtcloud/srt-cloud",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.32.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.citedin/citedin",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/insuranceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/md-chunk-lite",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.32.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.hermitsh/texts",
+      "version": "0.5.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.7",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.qconsultai/qconsul-booking",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.linkmcp/linkmcp",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.3.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.11.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.39",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/hoteloracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.ribqa/sentinel-aleph",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Worked-Fine-In-Dev/weirkey",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.11.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tensorust/ontology",
+      "version": "0.4.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.dexmond/dexmond-mcp",
+      "version": "2.7.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/paymentoracle",
+      "version": "0.7.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.rendrr/snn",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.sprites/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.10.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "network.tier1protocol/tier1",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.6",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tensorust/ontology",
+      "version": "0.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/newsoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "za.co.simcloud/simcloud",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/reserveoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.ribqa/sentinel-aleph",
+      "version": "2.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Worked-Fine-In-Dev/weirkey",
+      "version": "0.2.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.5.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.33.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.24",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.xiaoxihexiaoyu/everyinfra",
+      "version": "1.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.pranavkatariain/annotate-bio",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/revieworacle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.comparinger.app/jobs",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "xyz.twzrd.intel/twzrd-tape",
+      "version": "1.30.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-shaper-lite",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/hash-lite",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.36",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.1alexander/ai-visibility-tracker",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.ribqa/sentinel-aleph",
+      "version": "2.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.45",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-shaper-lite",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.inkujapanese/inku",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.feedoracle/compliance",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tulimoa/platform",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.cryptyx-ai/cryptyx-mcp-server",
+      "version": "0.12.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.ranjian/mcp-mysql",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/tidy-byte-tools",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.wauldo/wauldo",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.12",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.linkgents/linkgents",
+      "version": "1.0.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/cybershield",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.27",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/md-chunk-lite",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/dora",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Deesmo/arch-tools-mcp",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.alex-feel/mcp-context-server",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/hash-lite",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "pl.testyelektryka/testy",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/smartmoneyoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "eu.webrobot/webrobot",
+      "version": "2.14.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.bilbop1/prestige-voices",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.kijito/kijito",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.jhashantanu987-beep/kryptheon",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.zestli/commerce",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.36.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/dealoracle",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.20",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tulimoa/platform",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.26.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.2.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tensorust/qstate-notary",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.37.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.7.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/incidentoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.33",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.feedoracle/compliance",
+      "version": "3.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.aminshennan/sudan-atlas",
+      "version": "0.1.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tulimoa/platform",
+      "version": "1.5.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/governanceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.36.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.5",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/doraeventfabric",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/priceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/base64-lite",
+      "version": "1.0.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "tax.terminal/filing",
+      "version": "0.363.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "pl.testypolskiego/testy",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.34",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.2.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gbautomotoreslobos/pixel-perfect-replay-6260",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.arcticrex/veloci",
+      "version": "0.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/law",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "xyz.twzrd.intel/twzrd-tape",
+      "version": "1.30.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/mica",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.cedarstone-ventures/capledger",
+      "version": "2.35.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.26",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/md-chunk-lite",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.transcriptfetch/youtube-transcripts",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.hoghogh/chistara",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.40",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.comparinger.app/jobs",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.mados/mados",
+      "version": "0.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.emblemstudio-ai/emblem-studio",
+      "version": "1.4.18-beta",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.24.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.2.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.30",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/md-chunk-lite",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.26.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/base64-lite",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.citedin/citedin",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/seooraclev2",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.cryptyx-ai/cryptyx-mcp-server",
+      "version": "0.8.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.3.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.16",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.3.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "eu.webrobot/webrobot",
+      "version": "2.15.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.32.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.cryptyx-ai/cryptyx-mcp-server",
+      "version": "0.12.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/predictoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.workers.tarsanbeats.audiowrench-mcp/audio-tools",
+      "version": "0.1.0-beta.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.42",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.r3dz4r/datapulse-my",
+      "version": "3.70.21",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/driftoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.21",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/accessoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tensorust/ontology",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.transcriptfetch/youtube-transcripts",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.32.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.htmlradar/share",
+      "version": "0.12.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.inite-ai/inite-brain-service",
+      "version": "2.23.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.staccDOTsol/staccbot-tg",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.quartz24/verify",
+      "version": "1.3.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tulimoa/platform",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/quantum",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.dexmond/dexmond-mcp",
+      "version": "2.7.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.2.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.xiaoxihexiaoyu/everyinfra",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gatherhq.synthetic/research-reports",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "dev.sprites/mcp",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.kijito/kijito",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.32.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.13",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.44",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "id.ai.idlce/tontemboan",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "xyz.peerlytics/peerlytics",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/redirect-check-lite",
+      "version": "0.1.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.s2reason/medicare-fee-schedule",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.xiaoxihexiaoyu/everyinfra",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.mados/mados",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/healthguard",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.26.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.1alexander/ai-visibility-tracker",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.37.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.kairo1/kairo-connect",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/suioracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.vemonet/openroute-mcp",
+      "version": "0.0.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/rankoracle",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.2.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.silt/silt",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Worked-Fine-In-Dev/weirkey",
+      "version": "0.1.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.36.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/contractoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.TollWire/evidence-mcp",
+      "version": "0.1.4",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/reporting",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.inkujapanese/inku",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.15",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "xyz.usdctofiat/cash-out",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Worked-Fine-In-Dev/weirkey",
+      "version": "0.2.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/riskoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.Deesmo/arch-tools-mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.zebbern/hacktricks-mcp",
+      "version": "0.3.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/flightoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.28",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tulimoa/platform",
+      "version": "1.4.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "pl.testyniemieckiego/testy",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.11",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.11",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/memoryoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/invoiceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "tools.agent402/agent402",
+      "version": "0.23.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/agentguard",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.14",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/base64-lite",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-shaper-lite",
+      "version": "1.1.4",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.8",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "ai.hermitsh/texts",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/iso20022oracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.gurify/signing",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.35.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.kairo1/kairo-connect",
+      "version": "1.0.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.comparinger.app/jobs",
+      "version": "1.2.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "run.gtmos/free-leads",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/md-chunk-lite",
+      "version": "1.1.1",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.kunoluapps/citelog",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tensorust/mcp",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.srtcloud/srt-cloud",
+      "version": "1.0.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.bowmark/bowmark",
+      "version": "8.251.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/json-shaper-lite",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.37",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.10",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "xyz.peerlytics/peerlytics-data",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.jkresearch8/domscout",
+      "version": "1.0.10",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/doc2md-lite",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/ecommerceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.emblemstudio-ai/emblem-studio",
+      "version": "1.4.98-beta",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.35.1",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.sorindecu/vibeshipped",
+      "version": "1.6.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/predictionguard",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/dependencyoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "network.tier1protocol/tier1",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/zkevidenceoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.rhein1/agoragentic",
+      "version": "2.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-dev",
+      "version": "0.32.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/shoporacle",
+      "version": "2.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "app.samiswoi/firmy",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.tidybytetools/pdf-table-pull-lite",
+      "version": "1.3.2",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.structime/calculateurs",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-content",
+      "version": "0.32.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "com.tensorust/ontology",
+      "version": "0.1.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "pro.teamwars/esports",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.32",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.echelongraph/echelongraph-mcp",
+      "version": "3.2.9",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/yieldoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.tidybytetools/link-check-lite",
+      "version": "1.1.3",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.transcriptfetch/youtube-transcripts",
+      "version": "1.1.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.tooloracle/cloudoracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.22",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.eamwhite1/xrpl-referee",
+      "version": "7.0.17",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.tensorust/ontology",
+      "version": "0.5.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.tooloracle/joboracle",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "io.github.TollWire/evidence-mcp",
+      "version": "0.1.3",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "ai.midplane/midplane",
+      "version": "0.23.0",
+      "from": "active",
+      "to": "deprecated"
+    },
+    {
+      "server": "com.picktimeapp/booking",
+      "version": "1.0.0",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "io.github.wygogogo19/robotbase-web3",
+      "version": "0.32.2",
+      "from": "active",
+      "to": "deleted"
+    },
+    {
+      "server": "dev.sarnai/agent-discovery-board",
+      "version": "0.4.90",
+      "from": "active",
+      "to": "deprecated"
+    }
+  ],
+  "new_version_records": 8706,
+  "vanished_version_records": 0
+}
